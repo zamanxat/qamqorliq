@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    width: 100%;
+}
+
+.navbar-brand img {
+    width: 60px;
+    border-radius: 30px;
+}
+
+nav {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.carousel img {
+    margin-top: 30px;
+    border-radius: 0px;
+}
+
+.works {
+    margin-bottom: 50px;
+}
+
+.head-works {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.copynum {
+    margin-top: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 50px;
+
+}
+
+.copynum img {
+    width: 20px;
+    height: 20px;
+}
+
+.copynum p {
+    margin: 0;
+    user-select: all;
+    cursor: pointer;
+    border-radius: 10px;
+    border-color: #88888850;
+    border-width: 0.1px;
+    border-style: solid;
+    padding: 4px;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: black;
+    box-shadow: 0 0 5px #88888830;
+    font-family: lora;
+}
+
+.copynum button {
+    
+    border-radius: 10px;
+    border-color: #88888850;
+    border-width: 0.1px;
+    border-style: solid;
+    cursor: pointer;
+    padding: 4px;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    box-shadow: 0 0 5px #88888830;
+    font-family: lora;
+}
+
+.socials {
+    text-align: center;
+    margin-bottom: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+}
+
+.socials a img {
+    transition: transform 0.3s;
+}
+
+.socials a img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    background-color: #f8f9fa;
+    text-align: center;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+    padding-top: 10px;
+}
+
+footer p {
+    margin: 10px 0 0 0;
+    color: #555;
+    font-size: 1em;
+    font-family: 'Lora', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -30px;
+}
+
+.center p {
+    font-family: 'Lora', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.9em; 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgb(200, 200, 200);
+    width: max-content;
+    margin: auto;
+    padding: 5px 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);    
+    margin-top: -10px;
+
+}
